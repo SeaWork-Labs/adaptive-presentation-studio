@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "用户上传资料后，技能会自动执行： 识别 Excel、CSV、Word、PDF、PPT、TXT、Markdown、JSON 和图片。 统计样本量、合计、均值、中位数、最大值、最小值、标准差和缺失率。 分析趋势、分类结构、目标对比、Top/Bottom、相关性和异常值。 自动选择折线图、条形图、饼图、散点图或分布图。 提炼执行摘要、关键发现、数据限制和行动建议。 生成层次清晰的 16:9 PowerPoint。 自动校验页面越界、字号过小、文字过多和空白页面等问题。 每次任务可输出： .pptx 演示文稿 analysis.json 数据分析结果 deck_spec.json 页面内容和版式配置 validation.json PPT 质量检查结果"
+}

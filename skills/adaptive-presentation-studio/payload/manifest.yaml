@@ -1,0 +1,5 @@
+name: adaptive-presentation-studio
+display_name: Adaptive Presentation Studio
+version: 2.5.0
+description: "SeaWork 可编辑 PowerPoint 生成技能。按受众、目的及原资料逐页编排，支持一页汇报、内部详稿直出、人工框架确认、原生图表和表格、原图排版与讲者备注。默认双报告蓝色科技风，保留历史风格与参考模板入口。"
+entrypoint: SKILL.md

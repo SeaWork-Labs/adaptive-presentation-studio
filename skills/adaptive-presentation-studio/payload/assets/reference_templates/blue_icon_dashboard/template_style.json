@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "source_image": "reference_montage.jpg",
+  "name": "蓝白图标看板参考图（用户默认风格）",
+  "style_id": "blue-icon-dashboard",
+  "style_name": "蓝白图标看板风",
+  "slide_count": 1,
+  "slide_size": {
+    "width_emu": 12192000,
+    "height_emu": 6858000
+  },
+  "palette": {
+    "primary": "0042AB",
+    "accent": "2B7CD3",
+    "highlight": "F26A0D",
+    "background": "FFFFFF",
+    "surface": "FFFFFF",
+    "text": "1F2A37",
+    "muted": "5A6472",
+    "border": "C9DCF5",
+    "positive": "22A58B",
+    "negative": "E05252",
+    "soft": "EDF4FC",
+    "soft2": "F6FAFE",
+    "page_tint": "F1F4F9"
+  },
+  "font_colors": [
+    { "color": "0042AB", "count": 6, "inferred": false, "role": "title-band / heading" },
+    { "color": "F26A0D", "count": 5, "inferred": false, "role": "key-number highlight" },
+    { "color": "1F2A37", "count": 6, "inferred": false, "role": "body" },
+    { "color": "FFFFFF", "count": 6, "inferred": false, "role": "on-band / on-badge" },
+    { "color": "5A6472", "count": 4, "inferred": false, "role": "caption / unit" }
+  ],
+  "fill_colors": [
+    { "color": "FFFFFF", "count": 6 },
+    { "color": "EDF4FC", "count": 6 },
+    { "color": "0042AB", "count": 5 },
+    { "color": "F6FAFE", "count": 4 },
+    { "color": "2B7CD3", "count": 4 },
+    { "color": "F26A0D", "count": 3 }
+  ],
+  "background_colors": [
+    { "color": "FFFFFF", "count": 6 },
+    { "color": "EDF4FC", "count": 5 },
+    { "color": "0042AB", "count": 5 }
+  ],
+  "fonts": {
+    "font_cn": "Microsoft YaHei",
+    "font_en": "Arial",
+    "observed": [
+      "bold sans-serif Chinese headings",
+      "regular sans-serif body",
+      "bold tabular numerals for KPI values"
+    ]
+  },
+  "layout_signals": {
+    "dominant_layouts": [
+      { "name": "白色画布 + 顶部深蓝圆角标题带 + 深蓝副标题条", "count": 1 },
+      { "name": "左右双栏：图标列表栏 + 编号措施栏", "count": 1 },
+      { "name": "底部 KPI 指标卡横排（圆形图标徽章 + 橙色大数字）", "count": 1 },
+      { "name": "底部结论带（目标图标 + 结论文字 + 图标化流程）", "count": 1 }
+    ],
+    "image_heavy": false,
+    "image_shapes": 0,
+    "text_shapes": 0,
+    "icon_density": "high",
+    "icon_badge_style": "circle",
+    "icon_badge_fill": "accent",
+    "kpi_number_color": "highlight",
+    "preferred_slide_types": [
+      "cover",
+      "agenda",
+      "statement",
+      "content",
+      "cards",
+      "kpi",
+      "process",
+      "timeline",
+      "comparison",
+      "matrix",
+      "chart",
+      "table",
+      "summary",
+      "closing"
+    ],
+    "preferred_layouts": {
+      "cover": ["reference-board", "reference-flow"],
+      "agenda": ["reference-flow"],
+      "section": ["reference-board"],
+      "statement": ["reference-two-panel"],
+      "content": ["reference-two-panel", "reference-icon-list"],
+      "cards": ["reference-cards", "reference-icon-list"],
+      "kpi": ["reference-kpi-row"],
+      "process": ["reference-flow", "reference-step-list"],
+      "timeline": ["reference-flow"],
+      "comparison": ["reference-two-panel"],
+      "matrix": ["reference-matrix"],
+      "chart": ["reference-chart"],
+      "table": ["reference-table"],
+      "summary": ["reference-kpi-row", "reference-cards"],
+      "closing": ["reference-conclusion"]
+    }
+  },
+  "layout_recipes": [
+    {
+      "slide_type": "cover",
+      "recipe": "white-canvas-with-navy-title-band",
+      "title_zone": "top-band",
+      "content_zone": "two-module-board",
+      "visual_zone": "center-right"
+    },
+    {
+      "slide_type": "content",
+      "recipe": "icon-list-left-plus-step-list-right",
+      "title_zone": "top-band",
+      "content_zone": "two-panels",
+      "visual_zone": "inline-module"
+    },
+    {
+      "slide_type": "cards",
+      "recipe": "icon-badge-cards",
+      "title_zone": "top-band",
+      "content_zone": "center-grid",
+      "visual_zone": "inline-module"
+    },
+    {
+      "slide_type": "kpi",
+      "recipe": "kpi-stat-row-with-circle-badges",
+      "title_zone": "top-band",
+      "content_zone": "bottom-stat-row",
+      "visual_zone": "none"
+    },
+    {
+      "slide_type": "process",
+      "recipe": "numbered-icon-step-flow",
+      "title_zone": "top-band",
+      "content_zone": "horizontal-flow",
+      "visual_zone": "flow-nodes"
+    },
+    {
+      "slide_type": "comparison",
+      "recipe": "two-column-architecture-compare",
+      "title_zone": "top-band",
+      "content_zone": "two-panels"
+    },
+    {
+      "slide_type": "matrix",
+      "recipe": "structured-matrix",
+      "title_zone": "top-band",
+      "content_zone": "matrix-grid"
+    },
+    {
+      "slide_type": "chart",
+      "recipe": "chart-plus-insight-panel",
+      "title_zone": "top-band",
+      "content_zone": "chart-left-insights-right"
+    },
+    {
+      "slide_type": "closing",
+      "recipe": "conclusion-band-with-icon-flow",
+      "title_zone": "top-band",
+      "content_zone": "conclusion-band"
+    }
+  ],
+  "render_hints": {
+    "density": "dense-structured",
+    "header_variant": "reference-band",
+    "decorative_mode": "architecture-reference",
+    "footer_mode": "minimal-source",
+    "use_reference_images_as": "style-reference-only",
+    "fixed_reference_style": true,
+    "outer_board": "flat-white-canvas",
+    "title_bar": "navy-rounded",
+    "subtitle_bar": "navy-pill",
+    "corner_radius": "medium",
+    "shadow": "very-light",
+    "diagram_language": "thin-blue-connectors + icon-badged-cards + orange-key-numbers",
+    "icon_system": "semantic-native-icons",
+    "icon_badge": "circle",
+    "kpi_number_color": "F26A0D",
+    "accent_palette": [
+      "2B7CD3",
+      "22A58B",
+      "6B4BC3",
+      "F26A0D",
+      "E05252"
+    ]
+  },
+  "image_style": {
+    "contract_version": 1,
+    "applies_when": "用户未指定其他图片风格时的默认出图风格",
+    "style_name": "蓝白图标看板插画",
+    "engine_default": "architecture_blueprint",
+    "language": [
+      "扁平 2D 矢量图标插画，圆角几何模块，细线描边，无写实照片感、无 3D 渲染感",
+      "白色或极浅蓝画布，深海军蓝 #0042AB 为主色，中蓝 #2B7CD3 为辅助色",
+      "橙色 #F26A0D 只用于极少量关键数字或强调点，不铺面积",
+      "青绿 #22A58B、紫 #6B4BC3、红 #E05252 只作小面积功能分组色",
+      "图标统一装在圆形或圆角方形徽章内，徽章为实心蓝底 + 白色线性图标",
+      "模块以白色/极浅蓝圆角卡片承载，卡片有 1px 浅蓝细边框",
+      "连接关系用细蓝箭头或圆角胶囊，不使用网状装饰线",
+      "信息密度中高、排布规整，避免大面积空洞留白与装饰堆叠"
+    ],
+    "must_avoid": [
+      "写实照片、3D 渲染、玻璃拟态、霓虹发光",
+      "彩虹配色、渐变噪点、复杂纹理背景",
+      "图内出现中文或英文标签、页码、水印、边框",
+      "绘制精确坐标轴、百分比、数据标签（这些由 PowerPoint 原生元素承担）"
+    ],
+    "icon_language": [
+      "圆形实心蓝底 + 白色线性图标徽章",
+      "图标语义必须与文字标签一致：能耗=闪电、费用=硬币、设备=工厂/空调、时间=时钟、目标=靶心、措施=清单、问题=警告、数据=柱状图"
+    ],
+    "typography": [
+      "标题使用深蓝粗体，正文深灰，关键数字使用橙色粗体并放大",
+      "中文优先微软雅黑，英文与数字优先 Arial"
+    ]
+  },
+  "reference_images": [
+    {
+      "path": "reference_montage.jpg",
+      "relative_path": "reference_montage.jpg",
+      "width": 1672,
+      "height": 941,
+      "role": "style-reference-only"
+    }
+  ],
+  "notes": [
+    "该视觉系统以用户提供的「改善措施建立（问题识别-优化措施）」页面为唯一默认视觉基准：白底画布、深蓝标题带、图标徽章卡片、橙色关键数字、结论带与图标流程。",
+    "内容可变，但配色、图标徽章语言、卡片边框、关键数字高亮和信息密度保持一致。",
+    "参考图仅用于风格还原，不复制其中的业务文字、数字、水印或企业标识。",
+    "所有标题、标签、箭头、表格、图表和关键数据尽量使用 PowerPoint 原生可编辑元素。"
+  ]
+}

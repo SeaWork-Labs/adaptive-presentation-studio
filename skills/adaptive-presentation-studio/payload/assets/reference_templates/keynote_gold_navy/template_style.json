@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "source_image": "reference_montage.jpg",
+  "source_template": "1_副本.key",
+  "source_template_format": "Apple Keynote (iWork 13+)",
+  "name": "深蓝鎏金智能汇报风（Keynote 模板融合默认）",
+  "style_id": "keynote-gold-navy",
+  "style_name": "深蓝鎏金风",
+  "slide_count": 6,
+  "slide_size": {
+    "width_emu": 12192000,
+    "height_emu": 6858000
+  },
+  "palette": {
+    "primary": "1B3E8F",
+    "accent": "326DC0",
+    "highlight": "C39A1E",
+    "background": "FFFFFF",
+    "surface": "FFFFFF",
+    "text": "1B2436",
+    "muted": "6B7A90",
+    "border": "D5E3F5",
+    "positive": "1F9D8B",
+    "negative": "D94A4A",
+    "soft": "EAF2FD",
+    "soft2": "F6FAFF",
+    "page_tint": "F4F8FE",
+    "cover_bg": "020C1E",
+    "cover_glow": "112D76",
+    "cover_ink": "FFFFFF",
+    "gold": "FEF39A",
+    "gold_deep": "C39A1E",
+    "rule": "326DC0",
+    "footer_band": "CEDCFA",
+    "footer_ink": "6E8BB0"
+  },
+  "cover_style": {
+    "mode": "dark-navy-gold",
+    "background": "020C1E",
+    "glow": "112D76",
+    "title_ink": "FFFFFF",
+    "accent_ink": "FEF39A",
+    "accent_ink_deep": "C39A1E",
+    "brand_axis": "vertical-right",
+    "info_card": "frosted-glass-bottom-left",
+    "rule_under_title": "gold-hairline",
+    "imagery": "holographic-factory-blueprint",
+    "notes": [
+      "封面为深蓝近黑底（#020C1E）+ 蓝色辉光（#112D76），主标题纯白特粗，副标题与品牌竖排文字使用鎏金 #FEF39A。",
+      "标题下方可加一条极细鎏金短线；右下或右上放竖排品牌语（如「AI 旺未来」）。",
+      "左下角放磨砂玻璃信息卡，承载「报告单位 / 报告人 / 日期」等元信息。"
+    ]
+  },
+  "page_modes": {
+    "cover": "dark-navy-gold",
+    "section": "dark-navy-gold",
+    "slogan": "dark-black-gold",
+    "content": "light-white-blue",
+    "chart": "light-white-blue",
+    "kpi": "light-white-blue",
+    "closing": "light-white-blue",
+    "default": "light-white-blue"
+  },
+  "page_modes_notes": [
+    "page_modes 描述模板自带的页面版式语汇，由 build_deck.render_architecture_reference_slide() 直接读取，因此改这里即可改版式，不需要改代码。",
+    "深色页只有两类有实测依据：封面（近黑深蓝 + 蓝色辉光 + 鎏金）与标语页（黑金，模板资产为透明 PNG「求实 笃行 赋能 / Dream it possible」）。",
+    "closing 保持浅色：收束页承载行动清单等正文条目，深色页渲染器只输出标题/副标题/品牌语，走深色会丢失内容。",
+    "slogan 是模板页面类型，当前流水线不会自动产出该页型；如需使用，请显式指定。"
+  ],
+  "page_chrome": {
+    "light-white-blue": {
+      "canvas": "FFFFFF",
+      "title_ink": "1B2436",
+      "title_rule": "blue-double-rule",
+      "title_rule_primary": "326DC0",
+      "title_rule_secondary": "326DC0",
+      "title_rule_y": 0.92,
+      "footer_band": "blue-gradient-bokeh",
+      "footer_band_top": "F7F7FE",
+      "footer_band_mid": "CEDCFA",
+      "footer_band_bottom": "99C1EF",
+      "footer_ink": "6E8BB0",
+      "footer_tagline_slot": "center",
+      "bokeh": true,
+      "light_streaks": true
+    },
+    "dark-navy-gold": {
+      "canvas": "020C1E",
+      "glow": "112D76",
+      "title_ink": "FFFFFF",
+      "accent_ink": "FEF39A",
+      "rule": "gold-hairline",
+      "footer_band": "none",
+      "footer_ink": "B9C6DE"
+    },
+    "dark-black-gold": {
+      "canvas": "000000",
+      "glow": "1A1408",
+      "title_ink": "FEF39A",
+      "accent_ink": "FEF39A",
+      "rule": "gold-pill",
+      "footer_band": "none",
+      "footer_ink": "B9C6DE"
+    }
+  },
+  "font_colors": [
+    { "color": "FFFFFF", "count": 6, "inferred": false, "role": "封面主标题 / 深色页正文" },
+    { "color": "FEF39A", "count": 5, "inferred": false, "role": "封面鎏金强调 / 品牌竖排语" },
+    { "color": "1B2436", "count": 6, "inferred": false, "role": "浅色页标题与正文" },
+    { "color": "1B3E8F", "count": 5, "inferred": false, "role": "浅色页标题强调 / 分区小标题" },
+    { "color": "6E8BB0", "count": 4, "inferred": false, "role": "页脚标语 / 注释" },
+    { "color": "C39A1E", "count": 4, "inferred": false, "role": "浅色页关键数字（鎏金）" }
+  ],
+  "fill_colors": [
+    { "color": "FFFFFF", "count": 6 },
+    { "color": "F6FAFF", "count": 5 },
+    { "color": "EAF2FD", "count": 4 },
+    { "color": "326DC0", "count": 4 },
+    { "color": "1B3E8F", "count": 3 },
+    { "color": "CEDCFA", "count": 3 },
+    { "color": "020C1E", "count": 2 },
+    { "color": "C39A1E", "count": 2 }
+  ],
+  "background_colors": [
+    { "color": "FFFFFF", "count": 4 },
+    { "color": "020C1E", "count": 1 },
+    { "color": "000000", "count": 1 }
+  ],
+  "fonts": {
+    "font_cn": "Microsoft YaHei",
+    "font_en": "Helvetica",
+    "observed": [
+      "Microsoft YaHei",
+      "Noto Sans CJK SC",
+      "Helvetica",
+      "Calibri",
+      "ArialMT",
+      "特粗黑体中文标题（封面主标题）",
+      "等宽字距的页脚标语"
+    ]
+  },
+  "layout_signals": {
+    "dominant_layouts": [
+      { "name": "深蓝近黑封面 + 蓝色辉光 + 白色特粗主标题 + 鎏金竖排品牌语 + 磨砂玻璃信息卡", "count": 1 },
+      { "name": "纯黑标语页 + 鎏金立体大字 + 白色胶囊副标题", "count": 1 },
+      { "name": "浅色主题分隔页（国潮插画 + 蓝色科技元素）", "count": 1 },
+      { "name": "浅色内容母版：白底 + 蓝色双线标题分隔 + 蓝色渐变页脚带（光斑 + 斜向光带）", "count": 1 },
+      { "name": "浅色内页：极浅蓝天空渐变 + 底部细蓝线", "count": 1 },
+      { "name": "浅色内容页：白底 + 底部细蓝下划线 + 字距拉开的蓝色标语", "count": 1 }
+    ],
+    "image_heavy": true,
+    "image_shapes": 6,
+    "text_shapes": 0,
+    "icon_density": "high",
+    "icon_badge_style": "circle",
+    "icon_badge_fill": "accent",
+    "kpi_number_color": "gold_deep",
+    "preferred_slide_types": [
+      "cover",
+      "agenda",
+      "section",
+      "statement",
+      "content",
+      "cards",
+      "kpi",
+      "process",
+      "timeline",
+      "comparison",
+      "matrix",
+      "chart",
+      "table",
+      "summary",
+      "closing"
+    ],
+    "preferred_layouts": {
+      "cover": ["reference-board", "reference-flow"],
+      "agenda": ["reference-flow"],
+      "section": ["reference-board"],
+      "statement": ["reference-two-panel"],
+      "content": ["reference-two-panel", "reference-icon-list"],
+      "cards": ["reference-cards", "reference-icon-list"],
+      "kpi": ["reference-kpi-row"],
+      "process": ["reference-flow", "reference-step-list"],
+      "timeline": ["reference-flow"],
+      "comparison": ["reference-two-panel"],
+      "matrix": ["reference-matrix"],
+      "chart": ["reference-chart"],
+      "table": ["reference-table"],
+      "summary": ["reference-kpi-row", "reference-cards"],
+      "closing": ["reference-conclusion"]
+    }
+  },
+  "layout_recipes": [
+    {
+      "slide_type": "cover",
+      "recipe": "dark-navy-gold-cover",
+      "title_zone": "left-middle",
+      "content_zone": "frosted-info-card-bottom-left",
+      "visual_zone": "full-bleed-holographic"
+    },
+    {
+      "slide_type": "section",
+      "recipe": "dark-navy-gold-divider",
+      "title_zone": "left-middle",
+      "content_zone": "gold-hairline-under-title",
+      "visual_zone": "full-bleed-glow"
+    },
+    {
+      "slide_type": "content",
+      "recipe": "light-page-blue-double-rule-plus-icon-cards",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "two-panels",
+      "visual_zone": "inline-icon-module"
+    },
+    {
+      "slide_type": "cards",
+      "recipe": "icon-badge-cards-on-light-canvas",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "center-grid",
+      "visual_zone": "inline-icon-module"
+    },
+    {
+      "slide_type": "kpi",
+      "recipe": "kpi-stat-row-with-gold-key-numbers",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "bottom-stat-row",
+      "visual_zone": "none"
+    },
+    {
+      "slide_type": "process",
+      "recipe": "numbered-icon-step-flow",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "horizontal-flow",
+      "visual_zone": "flow-nodes"
+    },
+    {
+      "slide_type": "comparison",
+      "recipe": "two-column-compare-on-light-canvas",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "two-panels"
+    },
+    {
+      "slide_type": "matrix",
+      "recipe": "structured-matrix",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "matrix-grid"
+    },
+    {
+      "slide_type": "chart",
+      "recipe": "native-chart-plus-insight-rail",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "chart-left-insights-right"
+    },
+    {
+      "slide_type": "closing",
+      "recipe": "dark-navy-gold-closing-band",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "conclusion-band"
+    }
+  ],
+  "render_hints": {
+    "density": "dense-structured",
+    "header_variant": "reference-band",
+    "decorative_mode": "keynote-gold-navy",
+    "footer_mode": "brand-tagline",
+    "use_reference_images_as": "style-reference-only",
+    "fixed_reference_style": true,
+    "outer_board": "flat-white-canvas",
+    "title_bar": "no-band-dark-ink-plus-blue-double-rule",
+    "subtitle_bar": "none",
+    "corner_radius": "small",
+    "shadow": "none",
+    "diagram_language": "thin-blue-connectors + circle-icon-badges + gold-key-numbers",
+    "icon_system": "semantic-native-icons",
+    "icon_badge": "circle",
+    "kpi_number_color": "C39A1E",
+    "accent_palette": [
+      "326DC0",
+      "1B3E8F",
+      "1F9D8B",
+      "C39A1E",
+      "D94A4A"
+    ],
+    "cover_variant": "dark-navy-gold",
+    "content_variant": "light-white-blue",
+    "footer_tagline_default": "智能引领  组织活化"
+  },
+  "image_style": {
+    "contract_version": 2,
+    "applies_when": "用户未指定其他图片风格时的默认出图风格（融合自 Keynote 模板）",
+    "style_name": "深蓝鎏金科技插画",
+    "engine_default": "dark_navy_gold_tech",
+    "language": [
+      "扁平 2D 矢量 + 轻微体积光，圆角几何模块，细线描边；可用极简等距科技场景，但不要写实照片感",
+      "深色页画布用近黑深蓝 #020C1E，配 #112D76 蓝色辉光与冷色体积光；浅色页画布用纯白到 #F4F8FE 极浅蓝",
+      "主色深蓝 #1B3E8F 与亮蓝 #326DC0 承担结构，鎏金 #C39A1E（深色页可用亮金 #FEF39A）只用于关键数字、关键节点与细线强调",
+      "青绿 #1F9D8B、红 #D94A4A 只作小面积功能分组色，不铺大面积",
+      "图标统一装在圆形实心徽章内，徽章为蓝底 + 白色线性图标；关键徽章可用鎏金底",
+      "模块以白色或 #F6FAFF 圆角卡片承载，卡片使用 1px 浅蓝 #D5E3F5 细边框，不加阴影或仅极浅阴影",
+      "连接关系用细蓝箭头或圆角胶囊；深色页可用鎏金细线",
+      "浅色页底部允许一条蓝色渐变带（#F7F7FE→#CEDCFA→#99C1EF），带光斑与斜向光带，但不得遮挡内容",
+      "信息密度中高、排布规整，避免大面积空洞留白与装饰堆叠"
+    ],
+    "must_avoid": [
+      "写实照片、真实产品摄影、玻璃拟态过度堆叠、霓虹赛博发光",
+      "彩虹配色、渐变噪点、复杂纹理背景",
+      "图内出现中文或英文标签、页码、水印、边框、企业标识",
+      "绘制精确坐标轴、百分比、数据标签（这些由 PowerPoint 原生元素承担）",
+      "大面积纯金或纯黑铺底（除封面与标语页外）"
+    ],
+    "icon_language": [
+      "圆形实心蓝底 + 白色线性图标徽章；关键徽章可用鎏金 #C39A1E 底 + 白色图标",
+      "图标语义必须与文字标签一致：能耗=闪电、费用=硬币、设备=工厂/空调、时间=时钟、目标=靶心、措施=清单、问题=警告、数据=柱状图、智能=CPU、组织=人员/网络"
+    ],
+    "typography": [
+      "封面主标题白色特粗，副标题与品牌语鎏金；浅色页标题深墨 #1B2436 加粗，分区小标题深蓝 #1B3E8F",
+      "关键数字使用鎏金 #C39A1E 粗体并放大；正文深灰 #1B2436，注释与页脚 #6E8BB0",
+      "中文优先微软雅黑，英文与数字优先 Helvetica"
+    ]
+  },
+  "reference_images": [
+    {
+      "path": "reference_montage.jpg",
+      "relative_path": "reference_montage.jpg",
+      "width": 1952,
+      "height": 860,
+      "role": "style-reference-only"
+    },
+    {
+      "path": "cover_reference.jpg",
+      "relative_path": "cover_reference.jpg",
+      "width": 1024,
+      "height": 576,
+      "role": "cover-style-reference-only"
+    },
+    {
+      "path": "page_master_light.png",
+      "relative_path": "page_master_light.png",
+      "width": 1442,
+      "height": 816,
+      "role": "content-master-chrome-reference-only"
+    },
+    {
+      "path": "page_slogan_dark.png",
+      "relative_path": "page_slogan_dark.png",
+      "width": 1920,
+      "height": 1080,
+      "role": "slogan-page-style-reference-only"
+    },
+    {
+      "path": "page_light_sky.png",
+      "relative_path": "page_light_sky.png",
+      "width": 1513,
+      "height": 837,
+      "role": "light-background-style-reference-only"
+    }
+  ],
+  "notes": [
+    "该视觉系统由用户提供的 Apple Keynote 模板（1_副本.key）逆向提取后与本技能既有的图标/图表渲染能力融合而成，并作为技能默认视觉基准。",
+    "双层体系：封面与章节页用深蓝近黑 #020C1E + 蓝色辉光 #112D76 + 鎏金 #FEF39A；正文页用纯白/极浅蓝 + 蓝色双线标题分隔 + 蓝色渐变页脚带。",
+    "标题分隔线取自模板内容母版实测色 #326DC0，页脚带渐变实测为 #F7F7FE→#CEDCFA→#99C1EF。",
+    "字体由模板 DocumentStylesheet 实测：Microsoft YaHei / Noto Sans CJK SC / Helvetica / Calibri / ArialMT。",
+    "参考图仅用于风格还原，不复制模板中的业务文字、数字、企业标识、吉祥物或国潮插画。",
+    "所有标题、标签、箭头、表格、图表和关键数据尽量使用 PowerPoint 原生可编辑元素；原生图表由 chart_builder 负责，图标由 icon_library 负责。"
+  ]
+}

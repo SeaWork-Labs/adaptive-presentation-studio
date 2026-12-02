@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "source_pptx": "C:\\Users\\yygys\\Documents\\xwechat_files\\wxid_toxgzhgk83th22_e85f\\msg\\file\\2026-08\\Dify工作流入门培训课件(1).pptx",
+  "name": "Dify工作流入门培训课件",
+  "style_id": "dify-workflow-template",
+  "style_name": "Dify工作流课件风",
+  "slide_count": 60,
+  "slide_size": {
+    "width_emu": 12192000,
+    "height_emu": 6858000
+  },
+  "palette": {
+    "primary": "0040C0",
+    "accent": "4D8CFF",
+    "background": "FFFFFF",
+    "surface": "FFFFFF",
+    "text": "000000",
+    "muted": "64748B",
+    "border": "DDE6F1",
+    "positive": "10B981",
+    "negative": "EF4444",
+    "soft": "E8F0FF",
+    "soft2": "F3F7FF"
+  },
+  "font_colors": [
+    {
+      "color": "000000",
+      "count": 3,
+      "inferred": true
+    },
+    {
+      "color": "0040C0",
+      "count": 2,
+      "inferred": true
+    },
+    {
+      "color": "FFFFFF",
+      "count": 1,
+      "inferred": true
+    }
+  ],
+  "fill_colors": [
+    {
+      "color": "FFFFFF",
+      "count": 33
+    }
+  ],
+  "background_colors": [
+    {
+      "color": "FFFFFF",
+      "count": 786
+    },
+    {
+      "color": "0040C0",
+      "count": 126
+    },
+    {
+      "color": "F0FFFF",
+      "count": 66
+    },
+    {
+      "color": "0050E0",
+      "count": 60
+    },
+    {
+      "color": "F0F0FF",
+      "count": 60
+    },
+    {
+      "color": "0040D0",
+      "count": 48
+    },
+    {
+      "color": "0040B0",
+      "count": 30
+    },
+    {
+      "color": "2050C0",
+      "count": 30
+    },
+    {
+      "color": "0030B0",
+      "count": 30
+    },
+    {
+      "color": "0040E0",
+      "count": 24
+    },
+    {
+      "color": "0040A0",
+      "count": 24
+    },
+    {
+      "color": "000000",
+      "count": 24
+    }
+  ],
+  "fonts": {
+    "font_cn": "Microsoft YaHei",
+    "font_en": "Aptos",
+    "observed": []
+  },
+  "layout_signals": {
+    "dominant_layouts": [
+      {
+        "name": "自定义版式",
+        "count": 58
+      },
+      {
+        "name": "标题幻灯片",
+        "count": 1
+      },
+      {
+        "name": "标题和内容",
+        "count": 1
+      }
+    ],
+    "image_heavy": true,
+    "image_shapes": 59,
+    "text_shapes": 19,
+    "image_sizes": [
+      {
+        "width": 2685,
+        "height": 1561
+      },
+      {
+        "width": 1574,
+        "height": 891
+      },
+      {
+        "width": 1513,
+        "height": 837
+      },
+      {
+        "width": 1513,
+        "height": 837
+      },
+      {
+        "width": 530,
+        "height": 519
+      },
+      {
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "width": 1672,
+        "height": 941
+      }
+    ],
+    "preferred_slide_types": [
+      "cover",
+      "agenda",
+      "statement",
+      "content",
+      "process",
+      "chart",
+      "summary",
+      "closing"
+    ],
+    "preferred_layouts": {
+      "cover": [
+        "image-panel",
+        "geometric",
+        "minimal"
+      ],
+      "content": [
+        "sidebar",
+        "two-column",
+        "insight-rail"
+      ],
+      "process": [
+        "chevron",
+        "horizontal"
+      ],
+      "chart": [
+        "chart-hero",
+        "chart-left",
+        "chart-right"
+      ],
+      "cards": [
+        "three-column",
+        "quad-grid"
+      ]
+    }
+  },
+  "layout_recipes": [
+    {
+      "slide_type": "cover",
+      "recipe": "large-title-with-blue-accent",
+      "title_zone": "left-center",
+      "visual_zone": "right-or-full-bleed"
+    },
+    {
+      "slide_type": "section",
+      "recipe": "solid-blue-or-numbered-divider",
+      "title_zone": "center-left",
+      "visual_zone": "full-background"
+    },
+    {
+      "slide_type": "content",
+      "recipe": "white-canvas-with-blue-navigation",
+      "title_zone": "top-left",
+      "content_zone": "center-grid"
+    },
+    {
+      "slide_type": "process",
+      "recipe": "horizontal-workflow-steps",
+      "title_zone": "top-left",
+      "content_zone": "center-band"
+    },
+    {
+      "slide_type": "chart",
+      "recipe": "chart-hero-with-short-insights",
+      "title_zone": "top-left",
+      "content_zone": "large-chart-panel"
+    }
+  ],
+  "color_zone_signals": {
+    "corner_backgrounds": [
+      {
+        "color": "FFFFFF",
+        "count": 786
+      },
+      {
+        "color": "0040C0",
+        "count": 126
+      },
+      {
+        "color": "F0FFFF",
+        "count": 66
+      },
+      {
+        "color": "0050E0",
+        "count": 60
+      },
+      {
+        "color": "F0F0FF",
+        "count": 60
+      },
+      {
+        "color": "0040D0",
+        "count": 48
+      },
+      {
+        "color": "0040B0",
+        "count": 30
+      },
+      {
+        "color": "2050C0",
+        "count": 30
+      }
+    ],
+    "dominant_colors": [
+      {
+        "color": "FFFFFF",
+        "count": 162671
+      },
+      {
+        "color": "F0F0FF",
+        "count": 26399
+      },
+      {
+        "color": "F0FFFF",
+        "count": 16439
+      },
+      {
+        "color": "E0F0FF",
+        "count": 15814
+      },
+      {
+        "color": "0040C0",
+        "count": 11029
+      },
+      {
+        "color": "F0F0F0",
+        "count": 5564
+      },
+      {
+        "color": "0040D0",
+        "count": 4398
+      },
+      {
+        "color": "D0E0FF",
+        "count": 4237
+      },
+      {
+        "color": "000000",
+        "count": 3969
+      },
+      {
+        "color": "E0E0FF",
+        "count": 3593
+      },
+      {
+        "color": "E0E0E0",
+        "count": 3553
+      },
+      {
+        "color": "C0C0C0",
+        "count": 2855
+      }
+    ],
+    "recommended_usage": {
+      "background": "use high-frequency corner backgrounds",
+      "title": "use text color with primary blue emphasis",
+      "accent_shapes": "use primary or accent for thin bars, pills and workflow nodes"
+    }
+  },
+  "render_hints": {
+    "density": "breathable",
+    "header_variant": "friendly",
+    "decorative_mode": "dify-blue",
+    "footer_mode": "source-page",
+    "use_reference_images_as": "style-reference-only"
+  },
+  "reference_images": [
+    {
+      "path": "C:\\Users\\yygys\\Documents\\Codex\\2026-08-16\\cf\\work\\aps_107_release\\assets\\reference_templates\\dify_workflow\\reference_images\\reference_01.jpg",
+      "relative_path": "reference_images\\reference_01.jpg",
+      "source_media": "ppt/media/image35.png",
+      "width": 1672,
+      "height": 941,
+      "role": "style-reference-only"
+    },
+    {
+      "path": "C:\\Users\\yygys\\Documents\\Codex\\2026-08-16\\cf\\work\\aps_107_release\\assets\\reference_templates\\dify_workflow\\reference_images\\reference_02.jpg",
+      "relative_path": "reference_images\\reference_02.jpg",
+      "source_media": "ppt/media/image57.png",
+      "width": 1672,
+      "height": 941,
+      "role": "style-reference-only"
+    },
+    {
+      "path": "C:\\Users\\yygys\\Documents\\Codex\\2026-08-16\\cf\\work\\aps_107_release\\assets\\reference_templates\\dify_workflow\\reference_images\\reference_03.jpg",
+      "relative_path": "reference_images\\reference_03.jpg",
+      "source_media": "ppt/media/image34.png",
+      "width": 1672,
+      "height": 941,
+      "role": "style-reference-only"
+    },
+    {
+      "path": "C:\\Users\\yygys\\Documents\\Codex\\2026-08-16\\cf\\work\\aps_107_release\\assets\\reference_templates\\dify_workflow\\reference_images\\reference_04.jpg",
+      "relative_path": "reference_images\\reference_04.jpg",
+      "source_media": "ppt/media/image55.png",
+      "width": 1672,
+      "height": 941,
+      "role": "style-reference-only"
+    },
+    {
+      "path": "C:\\Users\\yygys\\Documents\\Codex\\2026-08-16\\cf\\work\\aps_107_release\\assets\\reference_templates\\dify_workflow\\reference_images\\reference_05.jpg",
+      "relative_path": "reference_images\\reference_05.jpg",
+      "source_media": "ppt/media/image56.png",
+      "width": 1672,
+      "height": 941,
+      "role": "style-reference-only"
+    },
+    {
+      "path": "C:\\Users\\yygys\\Documents\\Codex\\2026-08-16\\cf\\work\\aps_107_release\\assets\\reference_templates\\dify_workflow\\reference_images\\reference_06.jpg",
+      "relative_path": "reference_images\\reference_06.jpg",
+      "source_media": "ppt/media/image58.png",
+      "width": 1672,
+      "height": 941,
+      "role": "style-reference-only"
+    }
+  ],
+  "notes": [
+    "参考 PPT 可能包含整页图片，本技能提取视觉规律用于可编辑 PPT，不默认复制原页内容。",
+    "reference_images 仅作风格参考，正式输出仍应以用户资料为内容来源。"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "title": "新品上市整合方案",
+  "subtitle": "从用户洞察到执行路径",
+  "author": "项目组",
+  "audience": "管理层与渠道团队",
+  "purpose": "对齐策略并确认资源",
+  "date": "2026-08-03",
+  "mode": "proposal",
+  "planning": {
+    "target_pages": 10,
+    "actual_pages": 8,
+    "presentation_minutes": 15,
+    "content_complexity": "medium",
+    "manual_review_required": false
+  },
+  "provenance": {
+    "analysis_status": "pass",
+    "source_files": [
+      "项目方案.docx",
+      "经营数据.xlsx"
+    ],
+    "source_coverage": {
+      "source_file_count": 2,
+      "represented_source_count": 2,
+      "unrepresented_sources": [],
+      "coverage_ratio": 1.0
+    }
+  },
+  "theme": {
+    "name": "consulting-light",
+    "visual_style": "executive-consulting",
+    "density": "balanced",
+    "font_cn": "Microsoft YaHei",
+    "style_name": "高管咨询风",
+    "header_variant": "consulting",
+    "decorative_mode": "grid"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "layout": "auto",
+      "title": "新品上市整合方案",
+      "subtitle": "从用户洞察到执行路径"
+    },
+    {
+      "type": "statement",
+      "layout": "auto",
+      "title": "机会来自核心人群的场景缺口",
+      "key_message": "目标人群需要更便捷、更有辨识度的解决方案",
+      "body": "后续页面将说明洞察、策略和执行路径。",
+      "source": "项目方案.docx"
+    },
+    {
+      "type": "process",
+      "layout": "auto",
+      "title": "上市工作分为四个连续阶段",
+      "items": [
+        {
+          "title": "准备",
+          "body": "确认产品、渠道和传播资产"
+        },
+        {
+          "title": "预热",
+          "body": "建立人群认知和讨论"
+        },
+        {
+          "title": "引爆",
+          "body": "集中投放与销售转化"
+        },
+        {
+          "title": "复盘",
+          "body": "评估效果并优化"
+        }
+      ],
+      "source": "项目方案.docx"
+    },
+    {
+      "type": "chart",
+      "layout": "auto",
+      "title": "核心渠道贡献了主要增长",
+      "key_message": "线上渠道增量领先",
+      "image": "analysis/charts/channel_growth.png",
+      "insights": [
+        "线上增长更快",
+        "线下仍承担规模基础"
+      ],
+      "source": "经营数据.xlsx / 渠道Sheet / 2026年1-6月"
+    },
+    {
+      "type": "closing",
+      "layout": "auto",
+      "title": "下一步需要确认三项决策",
+      "items": [
+        {
+          "title": "预算",
+          "body": "确认首轮资源规模",
+          "owner": "负责人",
+          "timing": "本周"
+        },
+        {
+          "title": "渠道",
+          "body": "确认首发范围",
+          "owner": "渠道组",
+          "timing": "本周"
+        },
+        {
+          "title": "内容",
+          "body": "完成主视觉与内容资产",
+          "owner": "品牌组",
+          "timing": "下周"
+        }
+      ]
+    }
+  ]
+}

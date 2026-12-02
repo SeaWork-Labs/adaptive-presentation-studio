@@ -1,0 +1,57 @@
+{
+  "status": "planned",
+  "mode": "auto",
+  "provider": "host-imagegen",
+  "planned_count": 1,
+  "applied_count": 0,
+  "pending_count": 1,
+  "routing_summary": {
+    "engine_counts": {
+      "native_ppt": 0,
+      "architecture_blueprint": 1,
+      "material_illustration": 0
+    },
+    "structure_counts": {
+      "pipeline": 1
+    }
+  },
+  "items": [
+    {
+      "id": "visual-03",
+      "slide": 3,
+      "slide_type": "process",
+      "title": "实施路径分为三个阶段",
+      "kind": "process_diagram",
+      "engine": "architecture_blueprint",
+      "semantic_structure": "pipeline",
+      "label_mode": "native_overlay",
+      "precision_mode": "semantic_only",
+      "reference_policy": {
+        "required": false,
+        "reason": "",
+        "queries": [],
+        "evidence": []
+      },
+      "aspect_ratio": "16:9",
+      "recommended_size": {
+        "width": 1536,
+        "height": 864
+      },
+      "expected_filename": "slide-03-architecture_blueprint-pipeline.png",
+      "prompt": "为中文商务 PowerPoint 生成一张流程解释主视觉，采用从左到右的阶段路径，继承蓝白架构视觉；不生成文字标签，精确内容由 PowerPoint 原生元素承担。",
+      "negative_prompt": "乱码、错误文字、伪造数字、标题、页脚、页码、水印、低清晰度、主体被裁切",
+      "editable_labels": [
+        "资料梳理",
+        "课件开发",
+        "试讲复盘"
+      ],
+      "qa_checklist": [
+        "主体完整",
+        "流程顺序正确",
+        "无错误文字或伪造数字",
+        "缩小后仍能看懂"
+      ],
+      "status": "planned"
+    }
+  ]
+}

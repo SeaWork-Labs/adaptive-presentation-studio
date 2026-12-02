@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "source_templates": [
+    "故障报告_可编辑PPT_84页_满分版.pptx",
+    "精益标杆赛报告_完善美化版（内容优化版）V8_全篇风格统一版.pptx"
+  ],
+  "name": "WSPM双报告蓝色科技汇报风（默认）",
+  "style_id": "wspm-dual-report",
+  "style_name": "双报告蓝色科技风",
+  "slide_count": 183,
+  "slide_size": {
+    "width_emu": 12192000,
+    "height_emu": 6858000
+  },
+  "palette": {
+    "primary": "1B4FC0",
+    "accent": "45B0E8",
+    "highlight": "D9A23B",
+    "background": "FFFFFF",
+    "surface": "FFFFFF",
+    "text": "1E2C4C",
+    "muted": "567087",
+    "border": "C7D8EF",
+    "positive": "2E7D46",
+    "negative": "C0392B",
+    "soft": "E6F0FC",
+    "soft2": "F4F9FF",
+    "page_tint": "F0F7FF",
+    "cover_bg": "03142F",
+    "cover_glow": "0A4EC5",
+    "cover_ink": "FFFFFF",
+    "gold": "FFD45A",
+    "gold_deep": "D9A23B",
+    "rule": "45B0E8",
+    "footer_band": "DCE8FA",
+    "footer_ink": "567087"
+  },
+  "cover_style": {
+    "mode": "dark-neon-blue-gold",
+    "background": "03142F",
+    "glow": "0A4EC5",
+    "title_ink": "FFFFFF",
+    "accent_ink": "FFD45A",
+    "accent_ink_deep": "D9A23B",
+    "brand_axis": "vertical-right",
+    "info_card": "frosted-glass-bottom-left",
+    "rule_under_title": "cyan-hairline",
+    "imagery": "industrial-neon-dashboard",
+    "notes": [
+      "封面与章节页吸收故障报告的深蓝工业场景、蓝色霓虹线框、金色强调与齿轮/图表/设备图标语言。",
+      "信息卡与品牌语保持可编辑文本，不把报告原页业务内容固化进模板。"
+    ]
+  },
+  "page_modes": {
+    "cover": "dark-navy-gold",
+    "section": "dark-navy-gold",
+    "slogan": "dark-black-gold",
+    "content": "light-white-blue",
+    "cards": "light-white-blue",
+    "kpi": "light-white-blue",
+    "process": "light-white-blue",
+    "comparison": "light-white-blue",
+    "matrix": "light-white-blue",
+    "chart": "light-white-blue",
+    "table": "light-white-blue",
+    "closing": "light-white-blue",
+    "default": "light-white-blue"
+  },
+  "page_modes_notes": [
+    "封面/章节页采用故障报告的深蓝工业科技氛围；正文、图表、表格与流程页采用精益报告的蓝白可编辑布局。",
+    "深色页只承载标题与品牌语；正文信息一律留在浅色可编辑页，避免内容丢失。"
+  ],
+  "page_chrome": {
+    "light-white-blue": {
+      "canvas": "FFFFFF",
+      "title_ink": "1E2C4C",
+      "title_rule": "blue-double-rule",
+      "title_rule_primary": "1B4FC0",
+      "title_rule_secondary": "45B0E8",
+      "title_rule_y": 0.92,
+      "footer_band": "blue-gradient-bokeh",
+      "footer_band_top": "F4F9FF",
+      "footer_band_mid": "DCE8FA",
+      "footer_band_bottom": "86C0F2",
+      "footer_ink": "567087",
+      "footer_tagline_slot": "center",
+      "bokeh": true,
+      "light_streaks": true
+    },
+    "dark-navy-gold": {
+      "canvas": "03142F",
+      "glow": "0A4EC5",
+      "title_ink": "FFFFFF",
+      "accent_ink": "FFD45A",
+      "rule": "gold-hairline",
+      "footer_band": "none",
+      "footer_ink": "C7D8EF"
+    },
+    "dark-black-gold": {
+      "canvas": "000814",
+      "glow": "071D3D",
+      "title_ink": "FFD45A",
+      "accent_ink": "FFD45A",
+      "rule": "gold-pill",
+      "footer_band": "none",
+      "footer_ink": "C7D8EF"
+    }
+  },
+  "font_colors": [
+    {
+      "color": "FFFFFF",
+      "role": "深色页标题/图标反白"
+    },
+    {
+      "color": "1E2C4C",
+      "role": "浅色页正文与标题"
+    },
+    {
+      "color": "12377F",
+      "role": "分区小标题"
+    },
+    {
+      "color": "1B4FC0",
+      "role": "主导航与标题强调"
+    },
+    {
+      "color": "45B0E8",
+      "role": "蓝色线框与连接器"
+    },
+    {
+      "color": "D9A23B",
+      "role": "关键数字与高亮"
+    },
+    {
+      "color": "2E7D46",
+      "role": "改善/达成"
+    },
+    {
+      "color": "C0392B",
+      "role": "异常/损失"
+    }
+  ],
+  "fill_colors": [
+    {
+      "color": "1B4FC0",
+      "role": "标题带/主模块"
+    },
+    {
+      "color": "45B0E8",
+      "role": "线框/连接器"
+    },
+    {
+      "color": "FFFFFF",
+      "role": "正文画布"
+    },
+    {
+      "color": "F4F9FF",
+      "role": "浅蓝卡片"
+    },
+    {
+      "color": "DCE8FA",
+      "role": "弱背景"
+    },
+    {
+      "color": "D9A23B",
+      "role": "高亮节点"
+    },
+    {
+      "color": "2E7D46",
+      "role": "达成节点"
+    },
+    {
+      "color": "C0392B",
+      "role": "异常节点"
+    }
+  ],
+  "background_colors": [
+    {
+      "color": "FFFFFF",
+      "count": 1
+    },
+    {
+      "color": "03142F",
+      "count": 1
+    },
+    {
+      "color": "0A4EC5",
+      "count": 1
+    }
+  ],
+  "fonts": {
+    "font_cn": "Microsoft YaHei",
+    "font_en": "Aptos",
+    "observed": [
+      "Noto Sans SC",
+      "Microsoft YaHei",
+      "Aptos",
+      "Arial"
+    ]
+  },
+  "layout_signals": {
+    "dominant_layouts": [
+      {
+        "name": "深蓝工业科技封面：大标题 + 右侧看板/设备视觉 + 蓝金线框",
+        "count": 1
+      },
+      {
+        "name": "蓝白报告正文：顶部深蓝标题带/双线分隔 + 大面积可编辑内容区",
+        "count": 1
+      },
+      {
+        "name": "原生图表 + 右侧洞察栏",
+        "count": 1
+      },
+      {
+        "name": "圆形/六边形语义图标徽章 + 流程连接器",
+        "count": 1
+      },
+      {
+        "name": "多列指标卡、表格与证据索引",
+        "count": 1
+      }
+    ],
+    "image_heavy": false,
+    "icon_density": "high",
+    "icon_badge_style": "circle-or-hexagon",
+    "icon_badge_fill": "primary-or-gold",
+    "kpi_number_color": "gold_deep",
+    "preferred_slide_types": [
+      "cover",
+      "agenda",
+      "section",
+      "statement",
+      "content",
+      "cards",
+      "kpi",
+      "process",
+      "timeline",
+      "comparison",
+      "matrix",
+      "chart",
+      "table",
+      "summary",
+      "closing"
+    ],
+    "preferred_layouts": {
+      "cover": [
+        "reference-board",
+        "reference-flow",
+        "dark-hero"
+      ],
+      "content": [
+        "reference-two-panel",
+        "reference-icon-list",
+        "sidebar"
+      ],
+      "cards": [
+        "reference-cards",
+        "reference-icon-list",
+        "three-column",
+        "quad-grid"
+      ],
+      "process": [
+        "reference-flow",
+        "reference-step-list",
+        "horizontal"
+      ],
+      "chart": [
+        "reference-chart",
+        "chart-left",
+        "chart-hero"
+      ],
+      "table": [
+        "reference-table",
+        "full"
+      ],
+      "closing": [
+        "reference-conclusion",
+        "action-cards"
+      ]
+    }
+  },
+  "layout_recipes": [
+    {
+      "slide_type": "cover",
+      "recipe": "dark-industrial-neon-cover",
+      "title_zone": "left-middle",
+      "content_zone": "frosted-info-card-bottom-left",
+      "visual_zone": "right-dashboard-or-full-bleed"
+    },
+    {
+      "slide_type": "section",
+      "recipe": "dark-blue-gold-divider-with-section-number",
+      "title_zone": "left-middle",
+      "content_zone": "gold-hairline-under-title",
+      "visual_zone": "full-bleed-glow"
+    },
+    {
+      "slide_type": "content",
+      "recipe": "blue-report-title-bar-plus-icon-modules",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "two-panels-or-evidence-grid",
+      "visual_zone": "circle-icon-badges"
+    },
+    {
+      "slide_type": "cards",
+      "recipe": "multi-column-evidence-cards-with-semantic-icons",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "center-grid",
+      "visual_zone": "circle-or-hexagon-icon-badges"
+    },
+    {
+      "slide_type": "kpi",
+      "recipe": "kpi-stat-row-with-gold-key-numbers",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "bottom-stat-row",
+      "visual_zone": "none"
+    },
+    {
+      "slide_type": "process",
+      "recipe": "numbered-icon-step-flow-with-blue-connectors",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "horizontal-flow",
+      "visual_zone": "flow-nodes"
+    },
+    {
+      "slide_type": "chart",
+      "recipe": "native-chart-plus-insight-rail",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "chart-left-insights-right"
+    },
+    {
+      "slide_type": "table",
+      "recipe": "blue-header-evidence-table",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "structured-table-grid"
+    },
+    {
+      "slide_type": "closing",
+      "recipe": "light-conclusion-band-with-action-cards",
+      "title_zone": "top-left-dark-ink",
+      "content_zone": "conclusion-band"
+    }
+  ],
+  "render_hints": {
+    "density": "dense-structured",
+    "header_variant": "reference-band",
+    "decorative_mode": "wspm-dual-report",
+    "footer_mode": "minimal-source",
+    "use_reference_images_as": "style-reference-only",
+    "fixed_reference_style": true,
+    "outer_board": "flat-white-canvas",
+    "title_bar": "deep-blue-band-or-blue-double-rule",
+    "subtitle_bar": "short-blue-summary",
+    "corner_radius": "small",
+    "shadow": "none",
+    "diagram_language": "neon-blue connectors + circle/hexagon semantic icons + gold key numbers",
+    "icon_system": "semantic-native-icons",
+    "icon_badge": "circle-or-hexagon",
+    "kpi_number_color": "D9A23B",
+    "accent_palette": [
+      "1B4FC0",
+      "45B0E8",
+      "D9A23B",
+      "2E7D46",
+      "C0392B"
+    ],
+    "cover_variant": "dark-neon-blue-gold",
+    "content_variant": "light-white-blue",
+    "footer_tagline_default": "数据驱动  现场改善  可靠性提升"
+  },
+  "image_style": {
+    "contract_version": 3,
+    "applies_when": "用户未指定其他图片风格时的默认出图风格（融合两份 WSPM/故障报告）",
+    "style_name": "双报告蓝色工业科技视觉",
+    "engine_default": "dark_navy_gold_tech",
+    "language": [
+      "工业现场与设备主题优先使用深蓝/蓝白色温，封面和视觉特写可用故障报告式深蓝工业背景、蓝色霓虹线框、冷色体积光与少量金色高亮",
+      "正文配图保持精益报告式蓝白商务信息图气质：扁平 2D 矢量、圆角模块、细线连接器、干净留白与可读层级",
+      "图标沿用报告语义：设备/齿轮、人员/组织、清单/标准、图表/目标、AI/芯片、警告/异常、费用/硬币、时间/时钟",
+      "关键节点使用 #1B4FC0 / #45B0E8，重点与关键数字使用 #D9A23B，改善/达成使用 #2E7D46，异常/损失使用 #C0392B",
+      "图像只表达场景、机制和关系，不替代 PowerPoint 原生图表、表格、标签和精确数值"
+    ],
+    "must_avoid": [
+      "彩虹配色",
+      "过度赛博霓虹",
+      "复杂纹理背景",
+      "在图内写中文或英文标签",
+      "精确坐标轴/百分比/数据标签",
+      "与报告无关的品牌/人物/地点/设备事实",
+      "大面积纯金铺底"
+    ],
+    "icon_language": [
+      "圆形或六边形蓝色徽章 + 白色线性语义图标；关键节点可用金色徽章",
+      "齿轮/工厂=设备，人员=组织，清单=标准，柱状图=数据，芯片=AI，警告=异常，硬币=费用，时钟=时间"
+    ],
+    "typography": [
+      "若图像需要抽象字形只用不可读的短线/占位符，不生成可读文本；页面标题、标签、图表与数字由 PowerPoint 原生元素承担",
+      "中文优先 Noto Sans SC / Microsoft YaHei，英文与数字优先 Aptos"
+    ]
+  },
+  "reference_images": [
+    {
+      "path": "cover_dark_neon.jpg",
+      "relative_path": "cover_dark_neon.jpg",
+      "role": "dark-cover-style-reference-only"
+    },
+    {
+      "path": "dashboard_dark_neon.jpg",
+      "relative_path": "dashboard_dark_neon.jpg",
+      "role": "dark-dashboard-style-reference-only"
+    },
+    {
+      "path": "process_dark_neon.jpg",
+      "relative_path": "process_dark_neon.jpg",
+      "role": "dark-process-style-reference-only"
+    },
+    {
+      "path": "cards_dark_neon.jpg",
+      "relative_path": "cards_dark_neon.jpg",
+      "role": "dark-card-style-reference-only"
+    },
+    {
+      "path": "factory_photo_blue.jpg",
+      "relative_path": "factory_photo_blue.jpg",
+      "role": "industrial-photo-style-reference-only"
+    },
+    {
+      "path": "team_photo_blue.jpg",
+      "relative_path": "team-photo-blue.jpg",
+      "role": "industrial-photo-style-reference-only"
+    }
+  ],
+  "notes": [
+    "本合同融合故障报告的深蓝工业霓虹看板/流程/图标可视化语言与精益标杆赛报告的蓝白原生可编辑正文、表格、图表、图标模块布局。",
+    "参考图只用于风格和构图参考，不复制原报告业务文字、数字、单位、人物或企业标识。",
+    "图标由 icon_library 继续以 PowerPoint 原生矢量形状绘制；数据由 chart_builder 继续生成原生可编辑图表。"
+  ]
+}
